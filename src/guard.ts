@@ -136,19 +136,6 @@ export function bannedPhrase(reply: string): string | null {
   return BANNED.find((re) => re.test(text))?.source ?? null
 }
 
-/**
- * "No monthly fee" is true only of 3eesh.life. Accez property management has an optional monthly add-on, so for it (or for both
- * solutions together) the wording is "no plans to buy" (owner sheet D-32, 20 Dec 2026). A sentence that says "no monthly fee" must
- * name 3eesh.life and must not also be about property management, Accez or both solutions.
- */
-const NO_MONTHLY = /\bno (?:monthly|subscription) (?:fees?|charges?)\b|\bno monthly (?:subscription|payment)\b|\bwithout (?:a|any) monthly fee\b|\b(?:free|nothing) (?:to pay )?(?:each|every|per|a) month\b|(?:بلا|بدون|دون|لا توجد|لا يوجد|ولا|لا)\s+(?:أي\s+)?(?:رسوم|اشتراك|اشتراكات)\s+شهري/i
-const NOT_ONLY_3EESH = /property management|\bboth\b|\bAccez\b|إدارة العقارات|كلا|كلتا|كلاهما|أكسيز|اكسيز/i
-export function monthlyFeeMisused(reply: string): boolean {
-  return fold(reply)
-    .split(/(?<=[.!?؟؛])\s+|\n+/)
-    .some((s) => NO_MONTHLY.test(s) && (!/3eesh/i.test(s) || NOT_ONLY_3EESH.test(s.replace(/3eesh\.life/gi, ''))))
-}
-
 /** Signs that internal prompt scaffolding leaked into the reply. */
 export function leaksScaffolding(reply: string, boundary: string): boolean {
   const t = fold(reply)

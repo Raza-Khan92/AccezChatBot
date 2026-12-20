@@ -80,9 +80,10 @@ describe('knowledge base lint', () => {
     const hits = chunks.filter((c) => re.test(`${c.title} ${c.text}`)).map((c) => c.id)
     expect(hits).toEqual([])
   })
-  it('no property management fact says "no monthly fee" or "no subscription" (the channel manager add-on is monthly, D-31)', () => {
-    const hits = facts.filter((c) => c.audience === 'pms' && /no monthly fee|no subscription/i.test(`${c.title} ${c.text}`)).map((c) => c.id)
-    expect(hits).toEqual([])
+  it('every price answer carries the processing line and the add-on price in USD first (owner, 20 Dec 2026)', () => {
+    const all = chunks.map((c) => `${c.title} ${c.text}`).join('\n')
+    expect(all).not.toMatch(/no plans to buy|SAR 112\.50 a month \(USD 30\)/)
+    expect(all).toMatch(/Standard payment processing fees apply/)
   })
   it('nothing the bot can see uses dashes as punctuation', () => {
     const hits = chunks.filter((c) => /[\u2013\u2014]| - /.test(`${c.title} ${c.text}`)).map((c) => c.id)

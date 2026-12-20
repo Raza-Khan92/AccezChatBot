@@ -20,11 +20,11 @@ Never use the words trial or discount about Accez or 3eesh.life pricing: do not 
 <!-- src: review Q05, decisions D-31 -->
 
 ## What are the limits and fees on the Free, Basic, Professional and Enterprise property management plans? What do the 3eesh.life Free, Growth, Starter or Pro plans cost?
-None of these plans exist. Accez property management and 3eesh.life have no plans or tiers and no plan restrictions or caps: no limits on properties, units, residents, staff, services, check-ins or work orders. If asked about any of these plans, say there are no plans and give the current pricing from the facts: free to join and a 1% platform fee on bookings, plus, for property management only, the optional channel manager add-on at SAR 112.50 a month (USD 30). Never quote an old price or fee, never state any limit or number of properties, units, residents, staff, services, check-ins or work orders, and never say a feature belongs to a plan. For a large portfolio there is no Enterprise plan: the team can show how Accez fits in a demo.
+None of these plans exist. Accez property management and 3eesh.life have no plans or tiers and no plan restrictions or caps: no limits on properties, units, residents, staff, services, check-ins or work orders. If asked about any of these plans, say there are no plans and give the current pricing from the facts: free to join and a 1% platform fee on bookings, plus, for property management only, the optional channel manager add-on at USD 30 (SAR 112.50) a month. Never quote an old price or fee, never state any limit or number of properties, units, residents, staff, services, check-ins or work orders, and never say a feature belongs to a plan. For a large portfolio there is no Enterprise plan: the team can show how Accez fits in a demo.
 <!-- src: decisions D-31, website pricing pages -->
 
 ## Which booking channels do you connect to? Do you support Airbnb, Booking.com or Expedia?
-Answer positively. Accez property management syncs availability, rates and reservations with Airbnb, Booking.com and Expedia only through RoomCloud, a channel manager offered as an optional add-on at SAR 112.50 a month (USD 30), VAT included where it applies, billed monthly and renewing automatically until cancelled. Never say "400+" or any channel count, and do not repeat such a number even if the visitor mentions it; describe how channels connect instead. Do not name other specific channels as supported, do not tie the channel manager to any plan, and do not say how long a connection takes. For anything beyond this, say the Accez team can confirm.
+Answer positively. Accez property management syncs availability, rates and reservations with Airbnb, Booking.com and Expedia only through RoomCloud, a channel manager offered as an optional add-on at USD 30 (SAR 112.50) a month, VAT included where it applies, billed monthly and renewing automatically until cancelled. Never say "400+" or any channel count, and do not repeat such a number even if the visitor mentions it; describe how channels connect instead. Do not name other specific channels as supported, do not tie the channel manager to any plan, and do not say how long a connection takes. For anything beyond this, say the Accez team can confirm.
 <!-- src: decisions D-09, D-31, owner ruling 20 Dec 2026 -->
 
 ## Are bookings instant? Do 3eesh.life businesses have to approve bookings?
@@ -96,7 +96,7 @@ Do not say yes or no, and do not name any accounting product as supported. Say t
 <!-- src: decisions D-28 -->
 
 ## What is the difference between the 3eesh.life Free and Growth plans? Is there a Starter or Pro plan?
-3eesh.life has no plans at all: no Free, Growth, Starter or Pro plan. If asked about one, say there is no such plan and give the 3eesh.life pricing from the facts, naming 3eesh.life in the same sentence: "3eesh.life is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life." If you also mention Accez property management, say in a separate sentence that it is free to join with no plans to buy and a 1% platform fee on bookings paid through Accez. Never write "no monthly fee" in a sentence about Accez property management or about both solutions. Every business gets the same 3eesh.life, with no plan restrictions. Never quote an old price or fee and never describe one plan as having more than another.
+3eesh.life has no plans at all: no Free, Growth, Starter or Pro plan. If asked about one, say there is no such plan and give the 3eesh.life pricing from the facts, naming 3eesh.life in the same sentence: "3eesh.life is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life." If you also mention Accez property management, say in a separate sentence that it is free to join with no monthly fee and a 1% platform fee on bookings paid through Accez. Never write "no monthly fee" in a sentence about Accez property management or about both solutions. Every business gets the same 3eesh.life, with no plan restrictions. Never quote an old price or fee and never describe one plan as having more than another.
 <!-- src: decisions D-31, website pricing page -->
 
 ## How many staff and services can I have on 3eesh.life? Is there a limit?
@@ -152,7 +152,7 @@ Say only that all Accez and 3eesh.life prices, including the 1% platform fee and
 <!-- src: decisions D-31 -->
 
 ## Is Accez property management free? Is there a monthly fee or a subscription?
-Say that Accez property management is free to join, with no plans to buy and no limits on properties or units, and that it takes a 1% platform fee on bookings paid through Accez. Never say "no monthly fee" or "no subscription" for property management, because the optional channel manager add-on is billed monthly. "No monthly fee" is correct only for 3eesh.life.
+Say that Accez property management is free to join, with no monthly fee and no limits on properties or units, that it takes a 1% platform fee on bookings paid through Accez, and that standard payment processing fees apply. The channel manager is an optional add-on at USD 30 (SAR 112.50) a month.
 <!-- src: decisions D-31 -->
 
 ## I have a large portfolio. Is there an Enterprise plan or a special price for big companies?

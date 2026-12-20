@@ -63,7 +63,7 @@ A business appears on the public 3eesh.life marketplace after its profile has be
 <!-- src: SP-017, WEB-070 -->
 
 ## What plans does 3eesh.life have? How much does 3eesh.life cost?
-3eesh.life has no plans. It is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life. There is no Free, Growth, Starter or Pro plan to choose, and there are no plan restrictions or caps. 3eesh.life is separate from Accez property management. All prices include VAT where it applies. The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. The pricing is on the 3eesh.life pricing page at https://www.accez.cloud/pricing/3eesh-life/.
+3eesh.life has no plans. It is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life. There is no Free, Growth, Starter or Pro plan to choose, and there are no plan restrictions or caps. 3eesh.life is separate from Accez property management. All prices include VAT where it applies. Standard payment processing fees apply. The pricing is on the 3eesh.life pricing page at https://www.accez.cloud/pricing/3eesh-life/.
 <!-- src: website pricing page, decisions D-31 -->
 
 ## What do I get when I join 3eesh.life? Are there staff or service limits?

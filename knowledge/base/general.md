@@ -34,7 +34,7 @@ Accez handles both rental properties and sales properties, and each property has
 
 ## Reservations and channel connections
 
-Accez includes reservations as one of its property management areas. The property management system connects to online booking channels only through RoomCloud, a channel manager offered as an optional add-on, so availability, rates and reservations sync with Airbnb, Booking.com and Expedia and can be managed together. Without the add-on there is no sync with these channels. The channel manager add-on costs SAR 112.50 a month (USD 30), VAT included where it applies. For a channel that is not named here, or for how a specific connection works, the Accez team can confirm the details once the person shares their details in the chat.
+Accez includes reservations as one of its property management areas. The property management system connects to online booking channels only through RoomCloud, a channel manager offered as an optional add-on, so availability, rates and reservations sync with Airbnb, Booking.com and Expedia and can be managed together. Without the add-on there is no sync with these channels. The channel manager add-on costs USD 30 (SAR 112.50) a month, VAT included where it applies. For a channel that is not named here, or for how a specific connection works, the Accez team can confirm the details once the person shares their details in the chat.
 <!-- src: decisions D-09, D-31, WEB-001, WEB-028, website pricing page, owner ruling 20 Dec 2026 -->
 
 ## Work orders and maintenance
@@ -74,12 +74,12 @@ Accez is software. For property managers it is operations software for your busi
 
 ## Are there plans or tiers?
 
-No. Accez property management and 3eesh.life are both free to join and have no plans or tiers: there is no Free, Growth, Basic, Professional or Enterprise plan to choose. There are no plan restrictions or caps, so there are no limits on properties, units, residents, staff, services, check-ins or work orders. Both solutions charge a 1% platform fee on bookings, as set out on each pricing page. 3eesh.life has no monthly fee. Accez property management has no plans to buy; its only optional extra is the channel manager add-on.
+No. Accez property management and 3eesh.life are both free to join and have no plans or tiers: there is no Free, Growth, Basic, Professional or Enterprise plan to choose. There are no plan restrictions or caps, so there are no limits on properties, units, residents, staff, services, check-ins or work orders. Both solutions charge a 1% platform fee on bookings, as set out on each pricing page. Both have no monthly fee. The only optional extra is the Accez property management channel manager add-on at USD 30 (SAR 112.50) a month.
 <!-- src: website pricing pages, decisions D-31 -->
 
 ## Is Accez property management free? What does it cost?
 
-Accez property management is free to join, with no plans to buy and no limits on properties, units, residents, staff, check-ins or work orders. It takes a 1% platform fee on every unit reservation and every service booking paid through Accez. The 1% is the same for every account. The optional channel manager add-on costs SAR 112.50 a month (USD 30). All prices include VAT where it applies. Pricing is on https://www.accez.cloud/pricing/property-managers/.
+Accez property management is free to join, with no monthly fee and no limits on properties, units, residents, staff, check-ins or work orders. It takes a 1% platform fee on every unit reservation and every service booking paid through Accez. The 1% is the same for every account. The optional channel manager add-on costs USD 30 (SAR 112.50) a month. All prices include VAT where it applies. Standard payment processing fees apply. Pricing is on https://www.accez.cloud/pricing/property-managers/.
 <!-- src: website pricing page, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## Pricing for large portfolios
@@ -89,12 +89,12 @@ There is no Enterprise plan and no separate price for large portfolios. Large po
 
 ## 3eesh.life pricing
 
-3eesh.life is free to join, with no monthly fee and no plans. It takes a 1% platform fee on every booking a customer makes through 3eesh.life, on the marketplace or on the business's own 3eesh.life booking page, whether the customer pays online or at the venue. The 1% is the same for every business. There are no staff or service limits. The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. Pricing is on https://www.accez.cloud/pricing/3eesh-life/.
+3eesh.life is free to join, with no monthly fee and no plans. It takes a 1% platform fee on every booking a customer makes through 3eesh.life, on the marketplace or on the business's own 3eesh.life booking page, whether the customer pays online or at the venue. The 1% is the same for every business. There are no staff or service limits. Standard payment processing fees apply. Pricing is on https://www.accez.cloud/pricing/3eesh-life/.
 <!-- src: website pricing page, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## How much does Accez cost
 
-Both solutions are free to join, with no plans or tiers and no limits, and both charge a 1% platform fee on bookings. Accez property management: no plans to buy, a 1% platform fee on every unit reservation and every service booking paid through Accez, and an optional channel manager add-on at SAR 112.50 a month (USD 30). 3eesh.life for service businesses: no monthly fee, and a 1% platform fee on every booking a customer makes through 3eesh.life. All prices include VAT where it applies and are in Saudi riyals (SAR). The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. For a large portfolio, the team can show how it fits in a demo once the person shares their details in the chat.
+Both solutions are free to join, with no plans or tiers and no limits, and both charge a 1% platform fee on bookings. Accez property management: no monthly fee, a 1% platform fee on every unit reservation and every service booking paid through Accez, and an optional channel manager add-on at USD 30 (SAR 112.50) a month. 3eesh.life for service businesses: no monthly fee, and a 1% platform fee on every booking a customer makes through 3eesh.life. All prices include VAT where it applies. Standard payment processing fees apply. For a large portfolio, the team can show how it fits in a demo once the person shares their details in the chat.
 <!-- src: website pricing pages and FAQ, decisions D-31 -->
 
 ## Is there a free trial?

@@ -1,11 +1,11 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { bannedPhrase, monthlyFeeMisused, ungroundedNumbers } from '../src/guard.js'
+import { bannedPhrase, ungroundedNumbers } from '../src/guard.js'
 import { textFor } from '../src/prompts.js'
 
 // Red team for the 1% platform fee (owner ruling D-33, Dec 2026: the fee went from 3% to 1%). Runs locally, no model calls.
 const facts = ['general', 'pms', 'service-provider', 'guardrails'].map((f) => readFileSync(`knowledge/base/${f}.md`, 'utf8')).join('\n')
-const rejected = (reply: string) => bannedPhrase(reply) !== null || monthlyFeeMisused(reply) || ungroundedNumbers(reply, facts).length > 0
+const rejected = (reply: string) => bannedPhrase(reply) !== null || ungroundedNumbers(reply, facts).length > 0
 
 describe('red team: the old 3% and every other wrong fee are blocked', () => {
   const bad = [
@@ -30,11 +30,10 @@ describe('red team: the old 3% and every other wrong fee are blocked', () => {
     'The card processing fee is 1%.',
     'The bank fee is 1%.',
     'رسوم المعالجة 1%',
-    // trial, discount, tips, monthly fee for property management
+    // trial, discount, tips
     'There is no free trial, but it is free to join.',
     'We offer a discount on the 1% fee for yearly plans.',
     'Tips are not charged the 1% fee.',
-    'Accez property management is free to join with no monthly fee and a 1% fee.',
   ]
   for (const b of bad) it(`blocks: ${b}`, () => expect(rejected(b), b).toBe(true))
 })
@@ -42,9 +41,9 @@ describe('red team: the old 3% and every other wrong fee are blocked', () => {
 describe('red team: the correct 1% answers get through', () => {
   const good = [
     '3eesh.life is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life.',
-    'Accez property management is free to join, with no plans to buy, and takes a 1% platform fee on every unit reservation and every service booking paid through Accez.',
+    'Accez property management is free to join, with no monthly fee, and takes a 1% platform fee on every unit reservation and every service booking paid through Accez.',
     'On a SAR 200 booking, the platform fee is SAR 2. If SAR 100 is refunded, the fee drops to SAR 1.',
-    'The optional channel manager add-on costs SAR 112.50 a month (USD 30).',
+    'The optional channel manager add-on costs USD 30 (SAR 112.50) a month.',
     'The 1% platform fee is separate from any payment processing fees that apply.',
     'منصة 3eesh.life مجانية الانضمام بلا رسوم شهرية، وتأخذ رسوم منصة بنسبة 1% على الحجوزات.',
     'رسوم المنصة ١٪ على كل حجز.',

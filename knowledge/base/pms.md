@@ -3,7 +3,7 @@ audience: pms
 ---
 
 ## How do I sign up for the Accez property management system?
-You sign up on the sign-up page of the Accez property management system. You enter your first name, last name, email, phone number (with a country-code picker, Saudi Arabia +966 by default), a password and the password again. You also tick the SMS consent and Terms boxes and complete a reCAPTCHA. Joining is free, with no plans to buy. A phone number that is already registered is rejected.
+You sign up on the sign-up page of the Accez property management system. You enter your first name, last name, email, phone number (with a country-code picker, Saudi Arabia +966 by default), a password and the password again. You also tick the SMS consent and Terms boxes and complete a reCAPTCHA. Joining is free, with no monthly fee. A phone number that is already registered is rejected.
 <!-- src: DOC-001, PMS-001, PMS-002, DOC-006, decisions D-31 -->
 
 ## Do I have to verify my email and phone after signing up?
@@ -79,7 +79,7 @@ The property manager's menu in the Accez property management system includes Das
 <!-- src: PMS-070, PMS-021, PMS-339 -->
 
 ## What plans does the Accez property management system offer?
-None: the Accez property management system has no plans or tiers. It is free to join, with no plans to buy, and every property manager gets the same system. There is no Free, Basic, Professional or Enterprise plan to choose. It takes a 1% platform fee on bookings paid through Accez, and the only optional extra is the channel manager add-on at SAR 112.50 a month (USD 30). The pricing is on https://www.accez.cloud/pricing/property-managers/.
+None: the Accez property management system has no plans or tiers. It is free to join, with no monthly fee, and every property manager gets the same system. There is no Free, Basic, Professional or Enterprise plan to choose. It takes a 1% platform fee on bookings paid through Accez, and the only optional extra is the channel manager add-on at USD 30 (SAR 112.50) a month. The pricing is on https://www.accez.cloud/pricing/property-managers/.
 <!-- src: website pricing page, decisions D-31 -->
 
 ## Are there limits on properties, units, residents, staff, check-ins or work orders?
@@ -95,7 +95,7 @@ The 1% is calculated on the amount the guest or resident pays for the booking, i
 <!-- src: website pricing page, decisions D-31 -->
 
 ## Is there a free trial?
-The Accez property management system is free to join with no plans to buy, so you can sign up and start straight away. A 1% platform fee applies to bookings paid through Accez.
+The Accez property management system is free to join with no monthly fee, so you can sign up and start straight away. A 1% platform fee applies to bookings paid through Accez. Standard payment processing fees apply.
 <!-- src: decisions D-31 -->
 
 ## Is there an Enterprise plan? I manage a large portfolio.
@@ -103,11 +103,11 @@ There is no Enterprise plan and no custom plan. Large portfolios and property ma
 <!-- src: website pricing page, decisions D-27, D-31 -->
 
 ## How much does the Accez property management system cost?
-It is free to join, with no plans to buy and no limits on properties or units. It takes a 1% platform fee on every unit reservation and every service booking paid through Accez, and the optional channel manager add-on costs SAR 112.50 a month (USD 30). All prices include VAT where it applies and are in Saudi riyals (SAR). The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. The pricing is on https://www.accez.cloud/pricing/property-managers/.
+It is free to join, with no monthly fee and no limits on properties or units. It takes a 1% platform fee on every unit reservation and every service booking paid through Accez, and the optional channel manager add-on costs USD 30 (SAR 112.50) a month. All prices include VAT where it applies . Standard payment processing fees apply. The pricing is on https://www.accez.cloud/pricing/property-managers/.
 <!-- src: website pricing page and FAQ, decisions D-31 -->
 
 ## What is the channel manager add-on and how much does it cost?
-The channel manager add-on (RoomCloud) is optional, and it is the only way the Accez property management system syncs with Airbnb, Booking.com and Expedia. It syncs availability, rates and reservations with these channels. It costs SAR 112.50 a month (USD 30), VAT included where it applies, is billed monthly and renews automatically until cancelled. It is priced as an add-on because RoomCloud sets its own charges.
+The channel manager add-on (RoomCloud) is optional, and it is the only way the Accez property management system syncs with Airbnb, Booking.com and Expedia. It syncs availability, rates and reservations with these channels. It costs USD 30 (SAR 112.50) a month, VAT included where it applies, is billed monthly and renews automatically until cancelled. It is priced as an add-on because RoomCloud sets its own charges.
 <!-- src: website pricing page and FAQ, decisions D-09, D-31, owner ruling 20 Dec 2026 -->
 
 ## Which payment providers does the Accez property management system use?
@@ -319,7 +319,7 @@ In the Accez property management system, a property manager requests a channel c
 <!-- src: DOC-127, PMS-252 -->
 
 ## How many channels can I use? Does the channel manager cost extra?
-Channels connect only through the optional channel manager add-on (RoomCloud), which syncs availability, rates and reservations with Airbnb, Booking.com and Expedia and costs SAR 112.50 a month (USD 30). It is not tied to any plan, because there are no plans. Channel connections are requested by the property manager and reviewed by an Accez admin before they become connected. For anything beyond that, such as which other channels you can connect, please contact the Accez team.
+Channels connect only through the optional channel manager add-on (RoomCloud), which syncs availability, rates and reservations with Airbnb, Booking.com and Expedia and costs USD 30 (SAR 112.50) a month. It is not tied to any plan, because there are no plans. Channel connections are requested by the property manager and reviewed by an Accez admin before they become connected. For anything beyond that, such as which other channels you can connect, please contact the Accez team.
 <!-- src: D-09, D-31, website pricing page, owner ruling 20 Dec 2026 -->
 
 ## How do units map to channels?
