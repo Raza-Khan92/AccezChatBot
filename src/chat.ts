@@ -77,7 +77,7 @@ function problem(reply: string, grounding: string, boundary: string): string | n
   if (internalLeak(reply)) return 'it mentioned internal or technical details that customers must never be told'
   if (monthlyFeeMisused(reply)) return 'it said "no monthly fee" about Accez property management or about both solutions. Only 3eesh.life has no monthly fee; for Accez property management say "no plans to buy"'
   const banned = bannedPhrase(reply)
-  if (banned && TRIAL_OR_DISCOUNT.test(banned)) return 'it mentioned a trial or a discount. Never mention either, not even to say there is none: say it is free to join, so they can sign up and start straight away, and give the 3% pricing'
+  if (banned && TRIAL_OR_DISCOUNT.test(banned)) return 'it mentioned a trial or a discount. Never mention either, not even to say there is none: say it is free to join, so they can sign up and start straight away, and give the 1% pricing'
   if (banned) return 'it used a phrase that must not be used'
   const numbers = ungroundedNumbers(reply, grounding)
   if (numbers.length) return `it stated numbers the context does not support (${numbers.join(', ')})`

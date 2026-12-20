@@ -78,6 +78,10 @@ const BANNED = [
   /(?<![\d.,])185(?![.,]?\d)/,
   /\bSAR\s?(?:40|150)\s*(?:a|per|\/)\s*month|\b(?:40|150)\s?(?:SAR|riyals?|ريال)\s*(?:a\s+month|per\s+month|\/\s*month|شهري)/i,
   /(?<![\d.,])3\.5\s?%/,
+  // The old 3% platform fee (D-31) is retired by D-33: 3% is never stated, in any context.
+  /(?<![\d.,])3\s?%/,
+  // The old worked example (SAR 200 booking = SAR 6, SAR 3 after a SAR 100 refund) is retired with it: now SAR 2 and SAR 1.
+  /\b(?:SAR|ر\.?\s?س)\s?[36](?![\d.,]?\d)|(?<![\d.,])[36]\s?(?:SAR\b|ريال|ريالات|ر\.?\s?س)/i,
   /\bnew clients?'?s?\s+first\b|\bfirst\s+(?:marketplace\s+)?booking\b[^.\n]{0,40}\b(?:fee|charged|only)\b|\bonly\b[^.\n]{0,40}\bfirst\s+(?:marketplace\s+)?booking\b|\bdirect bookings?\s+(?:have|has|carry|pay|are)\s+(?:no|free)/i,
   /أول حجز[^.\n]{0,25}عميل جديد|عميل جديد[^.\n]{0,25}أول حجز/,
   /\b\d+\s+(?:check-ins|work orders)\s+(?:per|a|each)\s+month\b|\b\d+\s+residents\b/i,
@@ -113,14 +117,14 @@ const BANNED = [
 ]
 
 /**
- * The published platform fee (owner ruling D-31): 3% for both solutions. It is taken out before the BANNED checks run, so every
- * other percentage (1%, 3.5%, 5%, 10% ...) is still rejected. MISUSED_FEE runs on the text before it is taken out, because it is
- * about the 3% itself: it is the platform fee, never the bank or card processing fee.
+ * The published platform fee (owner ruling D-33, Dec 2026): 1% for both solutions (it was 3%). It is taken out before the BANNED checks
+ * run, so every other percentage (3%, 3.5%, 5%, 10% ...) is still rejected. MISUSED_FEE runs on the text before it is taken out, because
+ * it is about the 1% itself: it is the platform fee, never the bank or card processing fee.
  */
-const PUBLISHED_FEE = /(?<![\d.,])3\s?%/g
+const PUBLISHED_FEE = /(?<![\d.,])1\s?%/g
 const MISUSED_FEE = [
-  /\b(?:processing|bank|card|stripe|tap)\b[^.\n]{0,30}\b(?:fees?|charges?|rates?)\b[^.\n]{0,15}\b(?:is|are|of|at)\s+(?:also\s+|only\s+)?3\s?%|(?<![\d.,])3\s?%\s+(?:processing|bank|card)\s+(?:fee|charge)/i,
-  /(?:رسوم\s+(?:ال)?معالجة|رسوم\s+(?:ال)?بنك|(?:ال)?بنك)[^.\n،]{0,30}(?<![\d.,])3\s?%/,
+  /\b(?:processing|bank|card|stripe|tap)\b[^.\n]{0,30}\b(?:fees?|charges?|rates?)\b[^.\n]{0,15}\b(?:is|are|of|at)\s+(?:also\s+|only\s+)?1\s?%|(?<![\d.,])1\s?%\s+(?:processing|bank|card)\s+(?:fee|charge)/i,
+  /(?:رسوم\s+(?:ال)?معالجة|رسوم\s+(?:ال)?بنك|(?:ال)?بنك)[^.\n،]{0,30}(?<![\d.,])1\s?%/,
 ]
 
 export function bannedPhrase(reply: string): string | null {

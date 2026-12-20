@@ -79,7 +79,7 @@ The property manager's menu in the Accez property management system includes Das
 <!-- src: PMS-070, PMS-021, PMS-339 -->
 
 ## What plans does the Accez property management system offer?
-None: the Accez property management system has no plans or tiers. It is free to join, with no plans to buy, and every property manager gets the same system. There is no Free, Basic, Professional or Enterprise plan to choose. It takes a 3% platform fee on bookings paid through Accez, and the only optional extra is the channel manager add-on at SAR 112.50 a month (USD 30). The pricing is on https://www.accez.cloud/pricing/property-managers/.
+None: the Accez property management system has no plans or tiers. It is free to join, with no plans to buy, and every property manager gets the same system. There is no Free, Basic, Professional or Enterprise plan to choose. It takes a 1% platform fee on bookings paid through Accez, and the only optional extra is the channel manager add-on at SAR 112.50 a month (USD 30). The pricing is on https://www.accez.cloud/pricing/property-managers/.
 <!-- src: website pricing page, decisions D-31 -->
 
 ## Are there limits on properties, units, residents, staff, check-ins or work orders?
@@ -87,23 +87,23 @@ No. The Accez property management system has no plan restrictions or caps: there
 <!-- src: website pricing page, decisions D-31 -->
 
 ## What is the platform fee on Accez property management?
-Accez property management takes a 3% platform fee on every unit reservation and every service booking paid through Accez. The 3% is the same for every account, with no special or individual rates. The fee is deducted from the payout. The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.
+Accez property management takes a 1% platform fee on every unit reservation and every service booking paid through Accez. The 1% is the same for every account, with no special or individual rates. The fee is deducted from the payout. The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.
 <!-- src: website pricing page and FAQ, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## What is the Accez platform fee calculated on? What about deposits?
-The 3% is calculated on the amount the guest or resident pays for the booking, including any extras booked with it. For a deposit, the fee is on the amount actually paid through Accez. For example, a SAR 200 booking paid online has a platform fee of SAR 6, deducted from the payout. If SAR 100 of that booking is refunded to the guest, the fee drops to SAR 3, because the platform fee follows the money you keep. All prices include VAT where it applies.
+The 1% is calculated on the amount the guest or resident pays for the booking, including any extras booked with it. For a deposit, the fee is on the amount actually paid through Accez. For example, a SAR 200 booking paid online has a platform fee of SAR 2, deducted from the payout. If SAR 100 of that booking is refunded to the guest, the fee drops to SAR 1, because the platform fee follows the money you keep. All prices include VAT where it applies.
 <!-- src: website pricing page, decisions D-31 -->
 
 ## Is there a free trial?
-The Accez property management system is free to join with no plans to buy, so you can sign up and start straight away. A 3% platform fee applies to bookings paid through Accez.
+The Accez property management system is free to join with no plans to buy, so you can sign up and start straight away. A 1% platform fee applies to bookings paid through Accez.
 <!-- src: decisions D-31 -->
 
 ## Is there an Enterprise plan? I manage a large portfolio.
-There is no Enterprise plan and no custom plan. Large portfolios and property management companies use the same pricing as everyone: free to join, no limits on properties or units, a 3% platform fee on bookings paid through Accez, and the optional channel manager add-on. To see how the Accez property management system fits a large portfolio, ask for a demo by sharing your details in the chat.
+There is no Enterprise plan and no custom plan. Large portfolios and property management companies use the same pricing as everyone: free to join, no limits on properties or units, a 1% platform fee on bookings paid through Accez, and the optional channel manager add-on. To see how the Accez property management system fits a large portfolio, ask for a demo by sharing your details in the chat.
 <!-- src: website pricing page, decisions D-27, D-31 -->
 
 ## How much does the Accez property management system cost?
-It is free to join, with no plans to buy and no limits on properties or units. It takes a 3% platform fee on every unit reservation and every service booking paid through Accez, and the optional channel manager add-on costs SAR 112.50 a month (USD 30). All prices include VAT where it applies and are in Saudi riyals (SAR). The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. The pricing is on https://www.accez.cloud/pricing/property-managers/.
+It is free to join, with no plans to buy and no limits on properties or units. It takes a 1% platform fee on every unit reservation and every service booking paid through Accez, and the optional channel manager add-on costs SAR 112.50 a month (USD 30). All prices include VAT where it applies and are in Saudi riyals (SAR). The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. The pricing is on https://www.accez.cloud/pricing/property-managers/.
 <!-- src: website pricing page and FAQ, decisions D-31 -->
 
 ## What is the channel manager add-on and how much does it cost?

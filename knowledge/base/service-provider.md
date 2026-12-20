@@ -15,11 +15,11 @@ Any business that provides services and takes appointments can list on the 3eesh
 <!-- src: website FAQ, pricing page, decisions D-29 -->
 
 ## Who owns and operates 3eesh.life? Who do I pay?
-3eesh.life is a product of Cloud Valley LLC, a company registered in Saudi Arabia (commercial registration 1010637845), based in Riyadh. Cloud Valley LLC owns and operates 3eesh.life and is the party a business contracts with. Every amount payable for 3eesh.life, including the 3% platform fee, is charged by and payable to Cloud Valley LLC. In Arabic the company's name is شركة كلاود فالي.
+3eesh.life is a product of Cloud Valley LLC, a company registered in Saudi Arabia (commercial registration 1010637845), based in Riyadh. Cloud Valley LLC owns and operates 3eesh.life and is the party a business contracts with. Every amount payable for 3eesh.life, including the 1% platform fee, is charged by and payable to Cloud Valley LLC. In Arabic the company's name is شركة كلاود فالي.
 <!-- src: 3eesh.life Terms, decisions D-29, D-31, owner ruling 20 Dec 2026 -->
 
 ## How are customer payments handled on 3eesh.life?
-Customer payments made online through 3eesh.life are collected through the payment processor, Stripe or Tap. The business's share is then transferred to its connected account after the 3% platform fee, which is deducted from the payout, and the payment processing fees. The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. For how payment works on your specific account, please ask the team.
+Customer payments made online through 3eesh.life are collected through the payment processor, Stripe or Tap. The business's share is then transferred to its connected account after the 1% platform fee, which is deducted from the payout, and the payment processing fees. The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. For how payment works on your specific account, please ask the team.
 <!-- src: 3eesh.life Terms, pricing page, decisions D-29, D-31 -->
 
 ## How do I sign up for 3eesh.life? How do I register my business?
@@ -63,27 +63,27 @@ A business appears on the public 3eesh.life marketplace after its profile has be
 <!-- src: SP-017, WEB-070 -->
 
 ## What plans does 3eesh.life have? How much does 3eesh.life cost?
-3eesh.life has no plans. It is free to join, with no monthly fee, and takes a 3% platform fee on bookings made through 3eesh.life. There is no Free, Growth, Starter or Pro plan to choose, and there are no plan restrictions or caps. 3eesh.life is separate from Accez property management. All prices include VAT where it applies. The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. The pricing is on the 3eesh.life pricing page at https://www.accez.cloud/pricing/3eesh-life/.
+3eesh.life has no plans. It is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life. There is no Free, Growth, Starter or Pro plan to choose, and there are no plan restrictions or caps. 3eesh.life is separate from Accez property management. All prices include VAT where it applies. The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. The pricing is on the 3eesh.life pricing page at https://www.accez.cloud/pricing/3eesh-life/.
 <!-- src: website pricing page, decisions D-31 -->
 
 ## What do I get when I join 3eesh.life? Are there staff or service limits?
-Every business gets the same 3eesh.life, with no plans and no plan restrictions. That includes a public listing on the 3eesh.life marketplace, your own booking page, online booking and calendar, and ratings and reviews, with no limits on staff or services. Joining is free with no monthly fee, and a 3% platform fee applies to bookings made through 3eesh.life.
+Every business gets the same 3eesh.life, with no plans and no plan restrictions. That includes a public listing on the 3eesh.life marketplace, your own booking page, online booking and calendar, and ratings and reviews, with no limits on staff or services. Joining is free with no monthly fee, and a 1% platform fee applies to bookings made through 3eesh.life.
 <!-- src: website pricing page and 3eesh.life page, decisions D-31 -->
 
 ## Which bookings carry the 3eesh.life platform fee?
-Every booking a customer makes through 3eesh.life carries the 3% platform fee: bookings on the 3eesh.life marketplace and bookings on your own 3eesh.life booking page, whether the customer pays online or at your venue. The 3% is the same for every business, with no special or individual rates. The fee is calculated on the amount the customer pays for the booking, after any discount, including any extras booked with it. For example, a SAR 200 booking has a platform fee of SAR 6. The pricing is on https://www.accez.cloud/pricing/3eesh-life/.
+Every booking a customer makes through 3eesh.life carries the 1% platform fee: bookings on the 3eesh.life marketplace and bookings on your own 3eesh.life booking page, whether the customer pays online or at your venue. The 1% is the same for every business, with no special or individual rates. The fee is calculated on the amount the customer pays for the booking, after any discount, including any extras booked with it. For example, a SAR 200 booking has a platform fee of SAR 2. The pricing is on https://www.accez.cloud/pricing/3eesh-life/.
 <!-- src: website pricing page and FAQ, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## How is the 3eesh.life platform fee collected? Do I pay it on bookings paid at my venue?
-Yes, the 3% applies to every booking taken through 3eesh.life, however the customer pays. When the customer pays online through 3eesh.life, the fee is deducted from your payout: a SAR 200 booking paid online has a SAR 6 fee taken from the payout. When the customer pays at your venue, the fee is billed to you later: the same SAR 200 booking paid at the venue has a SAR 6 fee, billed later. For this you keep a card or bank account on file, or sign an agreement to be invoiced. Bookings you mark as cancelled or as a no show, where you keep nothing, are not billed. When you add the card or bank account for this, you authorise 3eesh.life to charge it for these fees. Unpaid fees remain payable, including after the account is closed.
+Yes, the 1% applies to every booking taken through 3eesh.life, however the customer pays. When the customer pays online through 3eesh.life, the fee is deducted from your payout: a SAR 200 booking paid online has a SAR 2 fee taken from the payout. When the customer pays at your venue, the fee is billed to you later: the same SAR 200 booking paid at the venue has a SAR 2 fee, billed later. For this you keep a card or bank account on file, or sign an agreement to be invoiced. Bookings you mark as cancelled or as a no show, where you keep nothing, are not billed. When you add the card or bank account for this, you authorise 3eesh.life to charge it for these fees. Unpaid fees remain payable, including after the account is closed.
 <!-- src: website pricing page and FAQ, 3eesh.life Terms, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## What happens to the 3eesh.life platform fee if a booking is refunded, cancelled or a no show?
-The platform fee follows the money you keep. A full refund to the customer reverses the platform fee on that booking in full. A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. A partial refund reduces the fee in proportion: for a SAR 200 booking with SAR 100 refunded to the customer, the fee drops to SAR 3. A cancellation or no show where you keep nothing has no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is 3% of the amount you keep. Card processing fees on refunds follow the payment processor's own rules.
+The platform fee follows the money you keep. A full refund to the customer reverses the platform fee on that booking in full. A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. A partial refund reduces the fee in proportion: for a SAR 200 booking with SAR 100 refunded to the customer, the fee drops to SAR 1. A cancellation or no show where you keep nothing has no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is 1% of the amount you keep. Card processing fees on refunds follow the payment processor's own rules.
 <!-- src: website pricing page, 3eesh.life Refund Policy, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## Do I get my own booking page?
-Yes. A 3eesh.life business gets its own booking page: a link of your own that your clients use to book you. Bookings made through your booking page carry the 3% platform fee, the same as marketplace bookings. Your business also has a public listing on the 3eesh.life marketplace, where new customers can find you.
+Yes. A 3eesh.life business gets its own booking page: a link of your own that your clients use to book you. Bookings made through your booking page carry the 1% platform fee, the same as marketplace bookings. Your business also has a public listing on the 3eesh.life marketplace, where new customers can find you.
 <!-- src: website 3eesh.life page and pricing page, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## What features does 3eesh.life include?
@@ -215,15 +215,15 @@ Deals let you offer deals on your services from the 3eesh.life partner portal. Y
 <!-- src: SP-165, website 3eesh.life page -->
 
 ## What are promo codes?
-Promo codes are discount codes a 3eesh.life business can give its clients. They are part of 3eesh.life for every business, because there are no plans or plan restrictions. When a promo code is used, the 3% platform fee is calculated on what the customer pays after the discount. For how they work on your account, the team can go through it with you.
+Promo codes are discount codes a 3eesh.life business can give its clients. They are part of 3eesh.life for every business, because there are no plans or plan restrictions. When a promo code is used, the 1% platform fee is calculated on what the customer pays after the discount. For how they work on your account, the team can go through it with you.
 <!-- src: website 3eesh.life page and pricing page, decisions D-31 -->
 
 ## Which payment providers does 3eesh.life use?
-Payments on 3eesh.life run through Stripe and Tap. The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. You connect your account to take payments from the Billing page of the 3eesh.life partner portal. If you have questions about which provider applies to your account or your customers, the team can confirm.
+Payments on 3eesh.life run through Stripe and Tap. The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement. You connect your account to take payments from the Billing page of the 3eesh.life partner portal. If you have questions about which provider applies to your account or your customers, the team can confirm.
 <!-- src: D-10, D-31, SP-113, website pricing page -->
 
 ## How can customers pay for a booking?
-Customers can pay for a 3eesh.life booking online, through Stripe or Tap, or at your venue. The 3% platform fee applies either way: for an online payment it is deducted from your payout, and for a venue payment it is billed to you later. For how payment works on your specific account, please ask the team.
+Customers can pay for a 3eesh.life booking online, through Stripe or Tap, or at your venue. The 1% platform fee applies either way: for an online payment it is deducted from your payout, and for a venue payment it is billed to you later. For how payment works on your specific account, please ask the team.
 <!-- src: SP-110, D-10, D-22, D-31 -->
 
 ## Do I need to set up payments before I can take card bookings?
@@ -243,7 +243,7 @@ The Transactions tab on the Billing page of the 3eesh.life partner portal lists 
 <!-- src: SP-120 -->
 
 ## Can I ask customers to pay a deposit?
-Yes. On the Policies page of the 3eesh.life partner portal you can set an upfront deposit percentage from 0 to 100. At 0, customers pay in full. When a deposit is set, customers choose between paying in full or paying the deposit now, and you collect the balance after the service. The platform fee is still 3% of the booking value: the part on the deposit is charged when the deposit is paid, and the rest is billed to you later only if the booking goes ahead.
+Yes. On the Policies page of the 3eesh.life partner portal you can set an upfront deposit percentage from 0 to 100. At 0, customers pay in full. When a deposit is set, customers choose between paying in full or paying the deposit now, and you collect the balance after the service. The platform fee is still 1% of the booking value: the part on the deposit is charged when the deposit is paid, and the rest is billed to you later only if the booking goes ahead.
 <!-- src: SP-123, SP-124, DOC-246, decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## How do gift cards work for 3eesh.life businesses?

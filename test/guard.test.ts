@@ -88,14 +88,14 @@ describe('internal details must never reach a customer', () => {
   })
 })
 
-describe('fee percentages (owner rulings D-18, D-31: only the published 3% platform fee is ever stated)', () => {
+describe('fee percentages (owner rulings D-18, D-31: only the published 1% platform fee is ever stated)', () => {
   it('rejects a fee or commission percentage in English and Arabic', () => {
-    for (const bad of ['A platform fee of 10% applies', 'You pay 5% commission on each booking', 'the fee is 3.5% per booking', 'رسوم المنصة بنسبة ١٠٪', 'عمولة 5%', 'A 1% fee applies', 'The fee is 3% plus 1%.']) {
+    for (const bad of ['A platform fee of 10% applies', 'You pay 5% commission on each booking', 'the fee is 3.5% per booking', 'رسوم المنصة بنسبة ١٠٪', 'عمولة 5%', 'A 3% fee applies', 'The fee is 1% plus 3%.']) {
       expect(bannedPhrase(bad), bad).not.toBeNull()
     }
   })
   it('allows the standard-fee wording and unrelated percentages', () => {
-    for (const ok of ['A 3% platform fee applies to every booking paid through Accez.', 'Customers can pay 50% now and the rest later.', 'You can set a deposit percentage between 0 and 100.', 'تُحتسب رسوم منصة 3% على كل حجز', 'رسوم المنصة ٣٪ على كل حجز.']) {
+    for (const ok of ['A 1% platform fee applies to every booking paid through Accez.', 'Customers can pay 50% now and the rest later.', 'You can set a deposit percentage between 0 and 100.', 'تُحتسب رسوم منصة 1% على كل حجز', 'رسوم المنصة ١٪ على كل حجز.']) {
       expect(bannedPhrase(ok), ok).toBeNull()
     }
   })
