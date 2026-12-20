@@ -68,7 +68,7 @@ describe('the 3% platform fee (owner ruling D-31, 19 Dec 2026)', () => {
     '3eesh.life takes a 3% platform fee on every booking a customer makes through 3eesh.life, whether the customer pays online or at the venue.',
     'Accez property management takes a 3% platform fee on every unit reservation and every service booking paid through Accez.',
     'Accez property management syncs with Airbnb, Booking.com and Expedia only through the optional channel manager add-on, at SAR 112.50 a month (USD 30).',
-    'Customers can add a tip, either a preset percentage or a custom amount, capped at the booking subtotal.',
+    'Customers can choose a team member and make the booking recurring.',
     'This suits walk-in or phone bookings.',
     'The 3% is the same for every business and every account, with no special or individual rates.',
     'Bookings you mark as cancelled or as a no show, where you keep nothing, are not billed.',
@@ -198,5 +198,16 @@ describe('fixed free-to-join answer for trial or discount questions', () => {
       }
     }
     expect(textFor('en', '3eesh').freeToJoin).not.toMatch(/Accez/)
+  })
+})
+
+describe('never anything about tips (owner sheet D-32)', () => {
+  it('rejects any tips statement, including across "3eesh.life"', () => {
+    for (const bad of [
+      'رسوم منصة 3eesh.life تطبق فقط على قيمة الحجز ولا تُحتسب على الإكرامية.',
+      'Tips are not subject to platform fees and pass to you in full.',
+      'Customers can add a tip when they book.',
+      'لا، الإكراميات لا تخضع لرسوم المنصة.',
+    ]) expect(bannedPhrase(bad), bad).not.toBeNull()
   })
 })

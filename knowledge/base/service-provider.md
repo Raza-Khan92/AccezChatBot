@@ -195,7 +195,7 @@ A customer on the 3eesh.life marketplace can cancel an upcoming booking from the
 <!-- src: SP-103, D-08 -->
 
 ## How does a customer book with me?
-On the 3eesh.life marketplace, a customer picks the services, then a date and time, then reviews and confirms. Along the way they can choose a team member, use a gift card, use loyalty points, add a tip, and choose to make the booking recurring. Each booking reaches your Bookings page in the 3eesh.life partner portal.
+On the 3eesh.life marketplace, a customer picks the services, then a date and time, then reviews and confirms. Along the way they can choose a team member, use a gift card, use loyalty points and choose to make the booking recurring. Each booking reaches your Bookings page in the 3eesh.life partner portal.
 <!-- src: SP-155, DOC-266 -->
 
 ## Can customers make a booking repeat?

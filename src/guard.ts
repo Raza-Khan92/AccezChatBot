@@ -87,14 +87,15 @@ const BANNED = [
   // Owner sheet D-32 (20 Dec 2026): never talk about a trial or a discount for Accez or 3eesh.life, not even to deny one.
   // Promo codes and loyalty points (discounts a business gives its own customers) stay allowed.
   /\b(?:free\s+)?trials?\b|فترة\s+تجريبية|تجربة\s+مجانية|نسخة\s+تجريبية|الفترة\s+التجريبية/i,
-  /\bno\s+(?:special\s+)?discounts?\b|\b(?:isn't|is\s+not|aren't|are\s+not|there's\s+no|there\s+is\s+no|without)\s+(?:a\s+|any\s+)?(?:special\s+)?discounts?\b|\b(?:accez|3eesh\.life|we)\s+(?:does\s+not\s+|doesn't\s+|do\s+not\s+|don't\s+)?(?:offers?|gives?|provides?)\s+(?:a\s+|any\s+)?discounts?\b|\bdiscounts?\s+(?:on|for|off)\s+(?:the\s+)?(?:platform\s+fee|3\s?%|fee|signing|joining|sign-?up|yearly|annual|plans?|pricing|large)/i,
+  /\bno\s+(?:special\s+)?discounts?\b|\b(?:isn't|is\s+not|aren't|are\s+not|there's\s+no|there\s+is\s+no|without)\s+(?:a\s+|any\s+)?(?:special\s+)?discounts?\b|\b(?:accez|3eesh life|we)\s+(?:does\s+not\s+|doesn't\s+|do\s+not\s+|don't\s+)?(?:offers?|gives?|provides?)\s+(?:a\s+|any\s+)?discounts?\b|\bdiscounts?\s+(?:on|for|off)\s+(?:the\s+)?(?:platform\s+fee|3\s?%|fee|signing|joining|sign-?up|yearly|annual|plans?|pricing|large)/i,
   /(?:لا\s+(?:توجد|يوجد)|بدون|دون|ليس\s+هناك|لا\s+نقدم|لا\s+تقدم)\s+(?:أي\s+)?(?:خصم|خصومات|تخفيض|تخفيضات)/,
   /\bVAT\b[^.\n]{0,30}(?<![\d.,])\d+(?:\.\d+)?\s?%|(?<![\d.,])\d+(?:\.\d+)?\s?%\s*VAT\b|ضريبة القيمة المضافة[^.\n]{0,30}\d+\s?%/i,
   /\bcommissions?\b|عمولة|عمولات|العمولة/i,
   // Owner ruling 20 Dec 2026: the assistant never says how tips, Airbnb, Booking.com or Expedia reservations, or bookings the business
   // enters itself (phone, walk in) relate to the platform fee. The company's Arabic name is شركة كلاود فالي, never a translation.
-  /\b(?:tips?|tipping|gratuit(?:y|ies))\b[^.\n]{0,60}\bfees?\b|\bfees?\b[^.\n]{0,60}\b(?:tips?|tipping|gratuit(?:y|ies))\b/i,
-  /(?:إكرامي|بقشيش)[^.\n]{0,60}رسوم|رسوم[^.\n]{0,60}(?:إكرامي|بقشيش)/,
+  // Owner sheet D-32: never say anything about tips (EN and AR), not how they relate to the fee and not that they exist.
+  /\b(?:tips?|tipping|gratuit(?:y|ies))\b/i,
+  /إكرامي|بقشيش/,
   /\b(?:airbnb|booking\.com|expedia)\b[^.\n]{0,80}\b(?:no|not|without|free of|exempt|don'?t|do not)\b[^.,;\n]{0,25}\b(?:fees?|charged|pay)\b|\bno\s+(?:accez\s+)?(?:platform\s+)?fee\b[^.\n]{0,80}\b(?:airbnb|booking\.com|expedia)\b/i,
   /\b(?:walk[- ]?ins?|phone bookings?|bookings? (?:you|the business|businesses|staff) (?:add|adds|enter|enters)|(?:add|added|enter|entered) (?:yourself|itself|themselves))\b[^.\n]{0,80}\b(?:no|not|free of|without|only)\b[^.,;\n]{0,40}\bfees?\b/i,
   /وادي السحاب/,
@@ -126,7 +127,8 @@ export function bannedPhrase(reply: string): string | null {
   const folded = fold(reply)
   const misused = MISUSED_FEE.find((re) => re.test(folded))
   if (misused) return misused.source
-  const text = folded.replace(PUBLISHED_FEE, ' the published fee ')
+  // The dot in 3eesh.life is not the end of a sentence for the rules below.
+  const text = folded.replace(/3eesh\.life/gi, '3eesh life').replace(PUBLISHED_FEE, ' the published fee ')
   return BANNED.find((re) => re.test(text))?.source ?? null
 }
 

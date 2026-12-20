@@ -95,7 +95,7 @@ describe('fee percentages (owner rulings D-18, D-31: only the published 3% platf
     }
   })
   it('allows the standard-fee wording and unrelated percentages', () => {
-    for (const ok of ['A 3% platform fee applies to every booking paid through Accez.', 'Customers can add a tip as a preset percentage.', 'You can set a deposit percentage between 0 and 100.', 'تُحتسب رسوم منصة 3% على كل حجز', 'رسوم المنصة ٣٪ على كل حجز.']) {
+    for (const ok of ['A 3% platform fee applies to every booking paid through Accez.', 'Customers can pay 50% now and the rest later.', 'You can set a deposit percentage between 0 and 100.', 'تُحتسب رسوم منصة 3% على كل حجز', 'رسوم المنصة ٣٪ على كل حجز.']) {
       expect(bannedPhrase(ok), ok).toBeNull()
     }
   })
