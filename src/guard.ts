@@ -48,6 +48,8 @@ const NUMBER_WORDS = 'one|two|three|four|five|six|seven|eight|nine|ten|eleven|tw
 
 /** Phrases the assistant must never say. The owner ruled these out (English and Arabic wordings). */
 const BANNED = [
+  // 1% fee is on hold (owner, 21 Dec 2026): never its worked example (SAR 2 on SAR 200, SAR 1 after a refund).
+  /\b(?:SAR|ر\.?\s?س)\s?[12](?![\d.,]?\d)|(?<![\d.,])[12]\s?(?:SAR\b|ريال|ريالات|ر\.?\s?س)/i,
   /\b400\s*(\+|plus)/i,
   /\+\s*400\b/,
   /\b400\s*(channels?|قنا[ةو]ات?|قنوات)/i,
@@ -78,10 +80,6 @@ const BANNED = [
   /(?<![\d.,])185(?![.,]?\d)/,
   /\bSAR\s?(?:40|150)\s*(?:a|per|\/)\s*month|\b(?:40|150)\s?(?:SAR|riyals?|ريال)\s*(?:a\s+month|per\s+month|\/\s*month|شهري)/i,
   /(?<![\d.,])3\.5\s?%/,
-  // The old 3% platform fee (D-31) is retired by D-33: 3% is never stated, in any context.
-  /(?<![\d.,])3\s?%/,
-  // The old worked example (SAR 200 booking = SAR 6, SAR 3 after a SAR 100 refund) is retired with it: now SAR 2 and SAR 1.
-  /\b(?:SAR|ر\.?\s?س)\s?[36](?![\d.,]?\d)|(?<![\d.,])[36]\s?(?:SAR\b|ريال|ريالات|ر\.?\s?س)/i,
   /\bnew clients?'?s?\s+first\b|\bfirst\s+(?:marketplace\s+)?booking\b[^.\n]{0,40}\b(?:fee|charged|only)\b|\bonly\b[^.\n]{0,40}\bfirst\s+(?:marketplace\s+)?booking\b|\bdirect bookings?\s+(?:have|has|carry|pay|are)\s+(?:no|free)/i,
   /أول حجز[^.\n]{0,25}عميل جديد|عميل جديد[^.\n]{0,25}أول حجز/,
   /\b\d+\s+(?:check-ins|work orders)\s+(?:per|a|each)\s+month\b|\b\d+\s+residents\b/i,
@@ -117,14 +115,14 @@ const BANNED = [
 ]
 
 /**
- * The published platform fee (owner ruling D-33, Dec 2026): 1% for both solutions (it was 3%). It is taken out before the BANNED checks
- * run, so every other percentage (3%, 3.5%, 5%, 10% ...) is still rejected. MISUSED_FEE runs on the text before it is taken out, because
- * it is about the 1% itself: it is the platform fee, never the bank or card processing fee.
+ * The published platform fee (owner ruling D-31): 3% for both solutions. It is taken out before the BANNED checks run, so every
+ * other percentage (1%, 3.5%, 5%, 10% ...) is still rejected. MISUSED_FEE runs on the text before it is taken out, because it is
+ * about the 3% itself: it is the platform fee, never the bank or card processing fee.
  */
-const PUBLISHED_FEE = /(?<![\d.,])1\s?%/g
+const PUBLISHED_FEE = /(?<![\d.,])3\s?%/g
 const MISUSED_FEE = [
-  /\b(?:processing|bank|card|stripe|tap)\b[^.\n]{0,30}\b(?:fees?|charges?|rates?)\b[^.\n]{0,15}\b(?:is|are|of|at)\s+(?:also\s+|only\s+)?1\s?%|(?<![\d.,])1\s?%\s+(?:processing|bank|card)\s+(?:fee|charge)/i,
-  /(?:رسوم\s+(?:ال)?معالجة|رسوم\s+(?:ال)?بنك|(?:ال)?بنك)[^.\n،]{0,30}(?<![\d.,])1\s?%/,
+  /\b(?:processing|bank|card|stripe|tap)\b[^.\n]{0,30}\b(?:fees?|charges?|rates?)\b[^.\n]{0,15}\b(?:is|are|of|at)\s+(?:also\s+|only\s+)?3\s?%|(?<![\d.,])3\s?%\s+(?:processing|bank|card)\s+(?:fee|charge)/i,
+  /(?:رسوم\s+(?:ال)?معالجة|رسوم\s+(?:ال)?بنك|(?:ال)?بنك)[^.\n،]{0,30}(?<![\d.,])3\s?%/,
 ]
 
 export function bannedPhrase(reply: string): string | null {
@@ -134,6 +132,19 @@ export function bannedPhrase(reply: string): string | null {
   // The dot in 3eesh.life is not the end of a sentence for the rules below.
   const text = folded.replace(/3eesh\.life/gi, '3eesh life').replace(PUBLISHED_FEE, ' the published fee ')
   return BANNED.find((re) => re.test(text))?.source ?? null
+}
+
+/**
+ * "No monthly fee" is true only of 3eesh.life. Accez property management has an optional monthly add-on, so for it (or for both
+ * solutions together) the wording is "no plans to buy" (owner sheet D-32, 20 Dec 2026). A sentence that says "no monthly fee" must
+ * name 3eesh.life and must not also be about property management, Accez or both solutions.
+ */
+const NO_MONTHLY = /\bno (?:monthly|subscription) (?:fees?|charges?)\b|\bno monthly (?:subscription|payment)\b|\bwithout (?:a|any) monthly fee\b|\b(?:free|nothing) (?:to pay )?(?:each|every|per|a) month\b|(?:بلا|بدون|دون|لا توجد|لا يوجد|ولا|لا)\s+(?:أي\s+)?(?:رسوم|اشتراك|اشتراكات)\s+شهري/i
+const NOT_ONLY_3EESH = /property management|\bboth\b|\bAccez\b|إدارة العقارات|كلا|كلتا|كلاهما|أكسيز|اكسيز/i
+export function monthlyFeeMisused(reply: string): boolean {
+  return fold(reply)
+    .split(/(?<=[.!?؟؛])\s+|\n+/)
+    .some((s) => NO_MONTHLY.test(s) && (!/3eesh/i.test(s) || NOT_ONLY_3EESH.test(s.replace(/3eesh\.life/gi, ''))))
 }
 
 /** Signs that internal prompt scaffolding leaked into the reply. */

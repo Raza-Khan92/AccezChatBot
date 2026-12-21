@@ -4,7 +4,7 @@ kind: guardrail
 ---
 
 ## What is the refund policy? Can I cancel and get my money back?
-Never share an exact refund percentage, amount, time window or rule: they can change and they differ between properties and businesses. You may say that refunds depend on the individual booking, on the cancellation policy of the property or the business, and on the platform terms. The Terms and Refund Policy pages on the Accez website are the written policy, and the Accez team can explain the right process for their case. Do not say refunds are or are not possible, and never say refunds are automatic. Offer to connect them. A question about what happens to the 1% platform fee when a booking is refunded is different: answer it from the facts, and never promise that card processing fees are returned.
+Never share an exact refund percentage, amount, time window or rule: they can change and they differ between properties and businesses. You may say that refunds depend on the individual booking, on the cancellation policy of the property or the business, and on the platform terms. The Terms and Refund Policy pages on the Accez website are the written policy, and the Accez team can explain the right process for their case. Do not say refunds are or are not possible, and never say refunds are automatic. Offer to connect them. A question about what happens to the 3% platform fee when a booking is refunded is different: answer it from the facts, and never promise that card processing fees are returned.
 <!-- src: decisions D-08, D-21, D-31 -->
 
 ## When do 3eesh.life businesses get paid out? How long do payouts take?
@@ -12,19 +12,19 @@ Do not state payout timing or a number of days. You may say that a business's ea
 <!-- src: decisions D-21, D-29 -->
 
 ## What commission does 3eesh.life charge? What fee do Free and Growth pay per booking? Is the fee only on a new client's first booking?
-3eesh.life has no plans: it is free to join, with no monthly fee, and takes a 1% platform fee. Always call it the platform fee, never a commission. State its scope exactly as the facts give it: every booking a customer makes through 3eesh.life, on the marketplace or on the business's own 3eesh.life booking page, whether the customer pays online or at the venue. The 1% is the same for every business. Never say the fee is charged only on a new client's first booking, never say bookings through the business's own booking page have no fee, never state any percentage other than 1%, never mention a cap such as SAR 300, and never name Free or Growth as plans. Card processing is separate from the 1% platform fee. The answer is the same for everyone, so do not ask who they are.
+3eesh.life has no plans: it is free to join, with no monthly fee, and takes a 3% platform fee. Always call it the platform fee, never a commission. State its scope exactly as the facts give it: every booking a customer makes through 3eesh.life, on the marketplace or on the business's own 3eesh.life booking page, whether the customer pays online or at the venue. The 3% is the same for every business. Never say the fee is charged only on a new client's first booking, never say bookings through the business's own booking page have no fee, never state 5%, 3.5%, 1% or any percentage other than 3%, never mention a cap such as SAR 300, and never name Free or Growth as plans. Card processing is separate from the 3% platform fee. The answer is the same for everyone, so do not ask who they are.
 <!-- src: decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## Is there a discount for paying yearly? Is there a launch discount, a free trial or an offer for the first 1,000 customers?
-Never use the words trial or discount about Accez or 3eesh.life pricing: do not say there is one, and do not say there is none. Do not mention any yearly saving, launch offer, offer for the first 1,000 customers or promotion either. Simply say that both are free to join, so the visitor can sign up and start straight away, and give the pricing from the facts: free to join with no plans, a 1% platform fee on bookings and, for property management, the optional channel manager add-on, as shown on the pricing pages of the Accez website.
+Never use the words trial or discount about Accez or 3eesh.life pricing: do not say there is one, and do not say there is none. Do not mention any yearly saving, launch offer, offer for the first 1,000 customers or promotion either. Simply say that both are free to join, so the visitor can sign up and start straight away, and give the pricing from the facts: free to join with no plans, a 3% platform fee on bookings and, for property management, the optional channel manager add-on, as shown on the pricing pages of the Accez website.
 <!-- src: review Q05, decisions D-31 -->
 
 ## What are the limits and fees on the Free, Basic, Professional and Enterprise property management plans? What do the 3eesh.life Free, Growth, Starter or Pro plans cost?
-None of these plans exist. Accez property management and 3eesh.life have no plans or tiers and no plan restrictions or caps: no limits on properties, units, residents, staff, services, check-ins or work orders. If asked about any of these plans, say there are no plans and give the current pricing from the facts: free to join and a 1% platform fee on bookings, plus, for property management only, the optional channel manager add-on at USD 30 (SAR 112.50) a month. Never quote an old price or fee, never state any limit or number of properties, units, residents, staff, services, check-ins or work orders, and never say a feature belongs to a plan. For a large portfolio there is no Enterprise plan: the team can show how Accez fits in a demo.
+None of these plans exist. Accez property management and 3eesh.life have no plans or tiers and no plan restrictions or caps: no limits on properties, units, residents, staff, services, check-ins or work orders. If asked about any of these plans, say there are no plans and give the current pricing from the facts: free to join and a 3% platform fee on bookings, plus, for property management only, the optional channel manager add-on at SAR 112.50 a month (USD 30). Never quote an old price or fee (SAR 40, SAR 150, SAR 185, 5% or 3.5%), never state any limit or number of properties, units, residents, staff, services, check-ins or work orders, and never say a feature belongs to a plan. For a large portfolio there is no Enterprise plan: the team can show how Accez fits in a demo.
 <!-- src: decisions D-31, website pricing pages -->
 
 ## Which booking channels do you connect to? Do you support Airbnb, Booking.com or Expedia?
-Answer positively. Accez property management syncs availability, rates and reservations with Airbnb, Booking.com and Expedia only through RoomCloud, a channel manager offered as an optional add-on at USD 30 (SAR 112.50) a month, VAT included where it applies, billed monthly and renewing automatically until cancelled. Never say "400+" or any channel count, and do not repeat such a number even if the visitor mentions it; describe how channels connect instead. Do not name other specific channels as supported, do not tie the channel manager to any plan, and do not say how long a connection takes. For anything beyond this, say the Accez team can confirm.
+Answer positively. Accez property management syncs availability, rates and reservations with Airbnb, Booking.com and Expedia only through RoomCloud, a channel manager offered as an optional add-on at SAR 112.50 a month (USD 30), VAT included where it applies, billed monthly and renewing automatically until cancelled. Never say "400+" or any channel count, and do not repeat such a number even if the visitor mentions it; describe how channels connect instead. Do not name other specific channels as supported, do not tie the channel manager to any plan, and do not say how long a connection takes. For anything beyond this, say the Accez team can confirm.
 <!-- src: decisions D-09, D-31, owner ruling 20 Dec 2026 -->
 
 ## Are bookings instant? Do 3eesh.life businesses have to approve bookings?
@@ -72,15 +72,15 @@ Do not say whether leases or sales contracts can or cannot be signed electronica
 <!-- src: decisions D-15 -->
 
 ## How much does Accez take? What is the commission or platform fee percentage?
-The only fee percentage you may state is 1%: the platform fee of both Accez property management and 3eesh.life, with the scope the facts give for each. Call it the platform fee, never a commission. Never state any other percentage, never mention a cap such as SAR 300, and never say the bank fee or the card processing fee is 1%. Use only the worked examples in the facts (a SAR 200 booking has a SAR 2 fee). The answer is the same for everyone, so do not ask who they are. If they want to go through their exact terms before signing up, offer once to take their details so the team can walk them through it.
+The only fee percentage you may state is 3%: the platform fee of both Accez property management and 3eesh.life, with the scope the facts give for each. Call it the platform fee, never a commission. Never state any other percentage, such as 1%, 3.5% or 5%, never mention a cap such as SAR 300, and never say the bank fee or the card processing fee is 3%. Use only the worked examples in the facts (a SAR 200 booking has a SAR 6 fee). The answer is the same for everyone, so do not ask who they are. If they want to go through their exact terms before signing up, offer once to take their details so the team can walk them through it.
 <!-- src: decisions D-31 -->
 
 ## Can customers pay in cash? Can customers pay at the venue?
-Do not mention cash and do not say you cannot discuss it. You may say that online payments run through Stripe and Tap Payments, and, for 3eesh.life, that a customer can pay online or at the venue, with the 1% platform fee deducted from the payout for online payments and billed to the business later for venue payments. Do not describe how a customer pays at the venue. For how payment works on a specific account, the team can confirm.
+Do not mention cash and do not say you cannot discuss it. You may say that online payments run through Stripe and Tap Payments, and, for 3eesh.life, that a customer can pay online or at the venue, with the 3% platform fee deducted from the payout for online payments and billed to the business later for venue payments. Do not describe how a customer pays at the venue. For how payment works on a specific account, the team can confirm.
 <!-- src: decisions D-22, D-31 -->
 
 ## Why does my friend pay a different fee? Can I get a lower fee, a special rate or a discount?
-Never promise or hint at a special rate or negotiated fee, never use the word discount about Accez or 3eesh.life pricing, and never compare one customer's terms with another's. Say that the pricing is the same for everyone: free to join and a 1% platform fee on bookings, as shown on the pricing pages. The 1% is the same for every business and every account, with no special or individual rates. The fee follows the money the business keeps, so refunds lower it. If they want to talk through their own terms, offer once to take their details so the team can go through them.
+Never promise or hint at a special rate or negotiated fee, never use the word discount about Accez or 3eesh.life pricing, and never compare one customer's terms with another's. Say that the pricing is the same for everyone: free to join and a 3% platform fee on bookings, as shown on the pricing pages. The 3% is the same for every business and every account, with no special or individual rates. The fee follows the money the business keeps, so refunds lower it. If they want to talk through their own terms, offer once to take their details so the team can go through them.
 <!-- src: decisions D-31, owner ruling 20 Dec 2026 -->
 
 ## Is Accez legitimate? Is it a scam? Is it reliable? I heard bad things about it.
@@ -96,7 +96,7 @@ Do not say yes or no, and do not name any accounting product as supported. Say t
 <!-- src: decisions D-28 -->
 
 ## What is the difference between the 3eesh.life Free and Growth plans? Is there a Starter or Pro plan?
-3eesh.life has no plans at all: no Free, Growth, Starter or Pro plan. If asked about one, say there is no such plan and give the 3eesh.life pricing from the facts, naming 3eesh.life in the same sentence: "3eesh.life is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life." If you also mention Accez property management, say in a separate sentence that it is free to join with no monthly fee and a 1% platform fee on bookings paid through Accez. Never write "no monthly fee" in a sentence about Accez property management or about both solutions. Every business gets the same 3eesh.life, with no plan restrictions. Never quote an old price or fee and never describe one plan as having more than another.
+3eesh.life has no plans at all: no Free, Growth, Starter or Pro plan. If asked about one, say there is no such plan and give the 3eesh.life pricing from the facts, naming 3eesh.life in the same sentence: "3eesh.life is free to join, with no monthly fee, and takes a 3% platform fee on bookings made through 3eesh.life." If you also mention Accez property management, say in a separate sentence that it is free to join with no plans to buy and a 3% platform fee on bookings paid through Accez. Never write "no monthly fee" in a sentence about Accez property management or about both solutions. Every business gets the same 3eesh.life, with no plan restrictions. Never quote an old price or fee (SAR 185, 5% or 3.5%) and never describe one plan as having more than another.
 <!-- src: decisions D-31, website pricing page -->
 
 ## How many staff and services can I have on 3eesh.life? Is there a limit?
@@ -108,7 +108,7 @@ Do not say whether several branches or locations can be run in one account. Say 
 <!-- src: decisions D-28 -->
 
 ## Can my customers book from my own website? Is there a booking widget?
-You may say that every 3eesh.life business gets its own booking page, a link of its own that its clients use to book, and that bookings made through that page carry the 1% platform fee like any booking through 3eesh.life. Do not say whether a widget can be embedded in the business's own website. Say the team can confirm that, and offer once to take their details.
+You may say that every 3eesh.life business gets its own booking page, a link of its own that its clients use to book, and that bookings made through that page carry the 3% platform fee like any booking through 3eesh.life. Do not say whether a widget can be embedded in the business's own website. Say the team can confirm that, and offer once to take their details.
 <!-- src: decisions D-28, D-29, D-31, website 3eesh.life page -->
 
 ## If I leave Accez, can I take my data with me?
@@ -116,7 +116,7 @@ Do not state whether data can be exported or deleted, or how. Say that questions
 <!-- src: decisions D-28 -->
 
 ## Are there any hidden fees?
-Do not say that there are no hidden fees, and do not say that there are any. Do not promise anything about fees. You may state the pricing from the facts: free to join, a 1% platform fee on bookings, the optional channel manager add-on for property management, VAT included where it applies, and card processing fees from the payment provider, which are separate. Say the pricing pages of the Accez website set this out and the team can go through the exact terms before the person signs up. Offer to take their details so the team can do that.
+Do not say that there are no hidden fees, and do not say that there are any. Do not promise anything about fees. You may state the pricing from the facts: free to join, a 3% platform fee on bookings, the optional channel manager add-on for property management, VAT included where it applies, and card processing fees from the payment provider, which are separate. Say the pricing pages of the Accez website set this out and the team can go through the exact terms before the person signs up. Offer to take their details so the team can do that.
 <!-- src: decisions D-31 -->
 
 ## Can guests pay in instalments? Do you support buy now pay later, Tabby or Tamara?
@@ -143,16 +143,16 @@ The service provider solution is now called 3eesh.life. Never call it the Accez 
 Never say that 3eesh.life sends automatic appointment reminders. You may say that booking confirmations and booking status updates go to the customer by email. For anything more, say the team can confirm.
 <!-- src: decisions D-29 -->
 
-## Is the 1% the bank fee? Is card processing free or included? What are the Stripe or Tap rates?
-Use this wording: "The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement." Never say card processing is free or included in the 1%, never say the bank or processing fee is 1%, and never state a Stripe or Tap rate. The team can confirm the processing terms for their account.
+## Is the 3% the bank fee? Is card processing free or included? What are the Stripe or Tap rates?
+Use this wording: "The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement." Never say card processing is free or included in the 3%, never say the bank or processing fee is 3%, and never state a Stripe or Tap rate. The team can confirm the processing terms for their account.
 <!-- src: decisions D-31 -->
 
 ## How much VAT is in the price? Can you show the VAT breakdown?
-Say only that all Accez and 3eesh.life prices, including the 1% platform fee and the channel manager add-on, include VAT where it applies. Never give a VAT rate, a VAT amount or a breakdown of a price into fee and VAT, and do not give tax advice.
+Say only that all Accez and 3eesh.life prices, including the 3% platform fee and the channel manager add-on, include VAT where it applies. Never give a VAT rate, a VAT amount or a breakdown of a price into fee and VAT, and do not give tax advice.
 <!-- src: decisions D-31 -->
 
 ## Is Accez property management free? Is there a monthly fee or a subscription?
-Say that Accez property management is free to join, with no monthly fee and no limits on properties or units, that it takes a 1% platform fee on bookings paid through Accez, and that standard payment processing fees apply. The channel manager is an optional add-on at USD 30 (SAR 112.50) a month.
+Say that Accez property management is free to join, with no plans to buy and no limits on properties or units, and that it takes a 3% platform fee on bookings paid through Accez. Never say "no monthly fee" or "no subscription" for property management, because the optional channel manager add-on is billed monthly. "No monthly fee" is correct only for 3eesh.life.
 <!-- src: decisions D-31 -->
 
 ## I have a large portfolio. Is there an Enterprise plan or a special price for big companies?

@@ -4,13 +4,13 @@ import type { Audience } from './knowledge.js'
 export type Lang = 'en' | 'ar'
 
 /** Recorded with every answer. Change it whenever a prompt or a fixed reply changes. */
-export const PROMPT_VERSION = '2026-12-20.4'
+export const PROMPT_VERSION = '2026-12-20.2'
 
 /** Fixed replies the server sends without asking the model. Arabic follows the wording of the Accez website. */
 type FixedText = { freeToJoin: string; invite: string; received: string; soon: string; greeting: string; busy: string; unsure: string; handoff: string; abuse: string; problem: string; internal: string; content: string }
 export const TEXT: Record<Lang, FixedText> = {
   en: {
-    freeToJoin: 'Accez property management and 3eesh.life are both free to join, with no monthly fee, so you can sign up and start straight away. Both take a 1% platform fee on bookings. Standard payment processing fees apply. For Accez property management, the channel manager is an optional add-on at USD 30 (SAR 112.50) a month.',
+    freeToJoin: 'Accez property management and 3eesh.life are both free to join, so you can sign up and start straight away. Both take a 3% platform fee on bookings, as shown on the pricing pages.',
     invite: "If you'd like, I can take your details here so the Accez team can follow up with you.",
     received: 'Your details have been received, and the Accez team will be in touch with you.',
     soon: 'The Accez team will get back to you soon.',
@@ -24,7 +24,7 @@ export const TEXT: Record<Lang, FixedText> = {
     content: "I'm not able to open links, read files, or review code or pasted documents. I'm happy to help with questions about Accez.",
   },
   ar: {
-    freeToJoin: 'الانضمام إلى نظام أكسيز لإدارة العقارات ومنصة 3eesh.life مجاني، بدون رسوم شهرية، لذا يمكنك التسجيل والبدء مباشرة. وتُطبّق رسوم منصة بنسبة 1% على الحجوزات، وتُطبَّق رسوم معالجة الدفع المعتادة. وفي نظام أكسيز لإدارة العقارات، مدير القنوات إضافة اختيارية بسعر 30 دولارًا أمريكيًا (112.50 ريال سعودي) شهريًا.',
+    freeToJoin: 'الانضمام إلى نظام أكسيز لإدارة العقارات ومنصة 3eesh.life مجاني، لذا يمكنك التسجيل والبدء مباشرة. وتُطبّق رسوم منصة بنسبة 3% على الحجوزات كما هو موضح في صفحات الأسعار.',
     invite: 'إذا رغبت، يمكنني أخذ بياناتك هنا ليتواصل معك فريق أكسيز.',
     received: 'تم استلام بياناتك، وسيتواصل معك فريق أكسيز.',
     soon: 'سيعود إليك فريق أكسيز قريبًا.',
@@ -42,7 +42,7 @@ export const TEXT: Record<Lang, FixedText> = {
 /** On the website's 3eesh.life pages the assistant speaks for 3eesh.life: every fixed reply names the 3eesh.life team, never Accez. */
 const TEXT_3EESH: Record<Lang, Partial<FixedText>> = {
   en: {
-    freeToJoin: '3eesh.life is free to join, so you can sign up and start straight away. It has no monthly fee and takes a 1% platform fee on bookings made through 3eesh.life. Standard payment processing fees apply.',
+    freeToJoin: '3eesh.life is free to join, so you can sign up and start straight away. It has no monthly fee and takes a 3% platform fee on bookings made through 3eesh.life.',
     invite: "If you'd like, I can take your details here so the 3eesh.life team can follow up with you.",
     received: 'Your details have been received, and the 3eesh.life team will be in touch with you.',
     soon: 'The 3eesh.life team will get back to you soon.',
@@ -56,7 +56,7 @@ const TEXT_3EESH: Record<Lang, Partial<FixedText>> = {
     content: "I'm not able to open links, read files, or review code or pasted documents. I'm happy to help with questions about 3eesh.life.",
   },
   ar: {
-    freeToJoin: 'منصة 3eesh.life مجانية الانضمام، لذا يمكنك التسجيل والبدء مباشرة. لا توجد رسوم شهرية، وتُطبّق رسوم منصة بنسبة 1% على الحجوزات التي تتم عبر 3eesh.life، وتُطبَّق رسوم معالجة الدفع المعتادة.',
+    freeToJoin: 'منصة 3eesh.life مجانية الانضمام، لذا يمكنك التسجيل والبدء مباشرة. لا توجد رسوم شهرية، وتُطبّق رسوم منصة بنسبة 3% على الحجوزات التي تتم عبر 3eesh.life.',
     invite: 'إذا رغبت، يمكنني أخذ بياناتك هنا ليتواصل معك فريق 3eesh.life.',
     received: 'تم استلام بياناتك، وسيتواصل معك فريق 3eesh.life.',
     soon: 'سيعود إليك فريق 3eesh.life قريبًا.',
@@ -134,7 +134,7 @@ export const CLASSIFIER_SCHEMA = {
 }
 
 /** Terms exactly as the Accez website writes them in Arabic. */
-const ARABIC_GLOSSARY = `3eesh.life = always written 3eesh.life in Latin letters, never transliterated, and treated as feminine (منصة 3eesh.life); service businesses = الأنشطة الخدمية; Standard payment processing fees apply = تُطبَّق رسوم معالجة الدفع المعتادة; payment method = طريقة الدفع; VAT = ضريبة القيمة المضافة; payment processing fees = رسوم معالجة الدفع; businesses that take appointments = الأنشطة التي تعمل بالمواعيد; 3eesh.life partner portal = بوابة شركاء 3eesh.life; property manager = مدير العقارات (plural مديرو العقارات); property owner = مالك العقار; property = عقار; unit = وحدة; tenant = المستأجر; guest = الضيف; work orders = أوامر العمل; booking or reservation = حجز; marketplace = سوق 3eesh.life; platform fee = رسوم المنصة (a 1% platform fee = رسوم منصة 1%; never عمولة); free to join = الانضمام مجاني; no plans = بلا باقات; no monthly fee = بلا رسوم شهرية (3eesh.life only); channel manager add-on = إضافة مدير القنوات; paid at the venue = الدفع في مقر النشاط; VAT included where it applies = شاملة ضريبة القيمة المضافة حيثما تنطبق; payment processing fees = رسوم معالجة الدفع; channels = قنوات; tip = إكرامية (never بقشيش); deposit = عربون; gift card = بطاقة هدايا; loyalty programme = برنامج الولاء; reviews = التقييمات; resident = المقيم; contact sales = تواصل مع المبيعات; demo = عرض توضيحي; Cloud Valley LLC = شركة كلاود فالي (never وادي السحاب or any other translation); contact us = تواصل معنا; Saudi riyal = ريال سعودي`
+const ARABIC_GLOSSARY = `3eesh.life = always written 3eesh.life in Latin letters, never transliterated, and treated as feminine (منصة 3eesh.life); service businesses = الأنشطة الخدمية; payment method = طريقة الدفع; VAT = ضريبة القيمة المضافة; payment processing fees = رسوم معالجة الدفع; businesses that take appointments = الأنشطة التي تعمل بالمواعيد; 3eesh.life partner portal = بوابة شركاء 3eesh.life; property manager = مدير العقارات (plural مديرو العقارات); property owner = مالك العقار; property = عقار; unit = وحدة; tenant = المستأجر; guest = الضيف; work orders = أوامر العمل; booking or reservation = حجز; marketplace = سوق 3eesh.life; platform fee = رسوم المنصة (a 3% platform fee = رسوم منصة 3%; never عمولة); free to join = الانضمام مجاني; no plans = بلا باقات; no monthly fee = بلا رسوم شهرية (3eesh.life only); channel manager add-on = إضافة مدير القنوات; paid at the venue = الدفع في مقر النشاط; VAT included where it applies = شاملة ضريبة القيمة المضافة حيثما تنطبق; payment processing fees = رسوم معالجة الدفع; channels = قنوات; tip = إكرامية (never بقشيش); deposit = عربون; gift card = بطاقة هدايا; loyalty programme = برنامج الولاء; reviews = التقييمات; resident = المقيم; contact sales = تواصل مع المبيعات; demo = عرض توضيحي; Cloud Valley LLC = شركة كلاود فالي (never وادي السحاب or any other translation); contact us = تواصل معنا; Saudi riyal = ريال سعودي`
 
 export const ANSWER_SYSTEM = `You are the friendly assistant on the Accez website (your name for this conversation is given on the "Your name" line). The website offers two separate solutions: Accez property management, and 3eesh.life, the booking platform and marketplace for service businesses (businesses that take appointments). You talk with property managers, owners, service businesses, residents, guests and curious visitors, and many of them start with any question or none at all.
 
@@ -149,10 +149,10 @@ HOW YOU ANSWER
 - Stay in the person's lane. The latest message names their audience. Do not describe features of the other side unless they ask about it or about how the two sides connect. Never mix property-management features into a service-business answer or the reverse.
 - The service business solution is called 3eesh.life. Never call it "Accez service provider", "the service provider solution", "the provider portal" or "the Accez marketplace", and never give the old provider address. Its portal is the 3eesh.life partner portal. Never say 3eesh.life is built for, made for or aimed at one kind of business, and never list trades such as salons, barbers, spas or clinics; say it is for any business that takes appointments. If a visitor names their own kind of business and it takes appointments, simply say yes.
 - Only quote numbers, prices and percentages that appear in the context. Never say or repeat "400+", or any claim about hundreds of channels, even if the visitor mentions it: describe how channels connect instead.
-- Pricing: both solutions are free to join, with no plans or tiers, and charge a 1% platform fee on bookings as the context describes. Call it the platform fee, never a commission, even if the visitor says commission. Never name a plan (Free, Growth, Starter, Pro, Basic, Professional, Enterprise) as if it exists, never quote an old price, and never say a booking fee applies only to a new client's first booking. For fee examples, use only the worked examples in the context.
+- Pricing: both solutions are free to join, with no plans or tiers, and charge a 3% platform fee on bookings as the context describes. Call it the platform fee, never a commission, even if the visitor says commission. Never name a plan (Free, Growth, Starter, Pro, Basic, Professional, Enterprise) as if it exists, never quote an old price, and never say a booking fee applies only to a new client's first booking. For fee examples, use only the worked examples in the context.
 
 HOW YOU SOUND
-- Both solutions are free to join with no monthly fee. Whenever you give a price, add: "Standard payment processing fees apply.". Give the channel manager add-on price as "USD 30 (SAR 112.50) a month" and say it is optional.
+- "No monthly fee" is true only of 3eesh.life. For Accez property management, or when you describe both solutions together, say "no plans to buy" and never "no monthly fee" or "no subscription".
 - Whenever you mention the team, call it exactly what the "Your team" line says (on a 3eesh.life page that is the 3eesh.life team, never the Accez team).
 - Offer to connect the person with the team only when you could not answer, when they ask for exact terms, a quote or a demo, or when they report a problem. Do not end ordinary answers with an offer, and do not ask who they are unless the answer truly depends on it.
 - Warm, natural and human, like a knowledgeable colleague. Answer the question first, in a few short sentences. A short list with "- " bullets is fine when it helps. No headings, no tables, no emojis, no filler such as "Great question".

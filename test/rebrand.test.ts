@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { bannedPhrase, endsWithRoleQuestion, ungroundedNumbers } from '../src/guard.js'
+import { bannedPhrase, endsWithRoleQuestion, monthlyFeeMisused, ungroundedNumbers } from '../src/guard.js'
 import { TEXT, everyVariant, teamFor3eesh, textFor } from '../src/prompts.js'
 
 // Owner ruling D-29 (8 December 2026): the service provider solution is now 3eesh.life.
@@ -36,7 +36,7 @@ describe('3eesh.life rebrand: correct replies that must pass', () => {
     'Start at the 3eesh.life partner portal: https://partners.3eesh.life/sp/login',
     '3eesh.life is free to join, with no monthly fee and no plans.',
     'There is no Growth plan: every business gets the same 3eesh.life, with no limits on staff or services.',
-    'Accez property management is free to join, with no monthly fee and no limits on properties or units.',
+    'Accez property management is free to join, with no plans to buy and no limits on properties or units.',
     'Guests receive a check-in reminder email before arrival.',
     'Accez sends a check-in reminder before arrival.',
     'Booking confirmations go to the customer by email.',
@@ -63,32 +63,32 @@ describe('the brand name is not a number', () => {
   })
 })
 
-describe('the 1% platform fee (owner ruling D-31, 19 Dec 2026)', () => {
+describe('the 3% platform fee (owner ruling D-31, 19 Dec 2026)', () => {
   const ok = [
-    '3eesh.life takes a 1% platform fee on every booking a customer makes through 3eesh.life, whether the customer pays online or at the venue.',
-    'Accez property management takes a 1% platform fee on every unit reservation and every service booking paid through Accez.',
-    'Accez property management syncs with Airbnb, Booking.com and Expedia only through the optional channel manager add-on, at USD 30 (SAR 112.50) a month.',
+    '3eesh.life takes a 3% platform fee on every booking a customer makes through 3eesh.life, whether the customer pays online or at the venue.',
+    'Accez property management takes a 3% platform fee on every unit reservation and every service booking paid through Accez.',
+    'Accez property management syncs with Airbnb, Booking.com and Expedia only through the optional channel manager add-on, at SAR 112.50 a month (USD 30).',
     'Customers can choose a team member and make the booking recurring.',
     'This suits walk-in or phone bookings.',
-    'The 1% is the same for every business and every account, with no special or individual rates.',
+    'The 3% is the same for every business and every account, with no special or individual rates.',
     'Bookings you mark as cancelled or as a no show, where you keep nothing, are not billed.',
-    'Accez property management is free to join, with no monthly fee, a 1% platform fee on bookings paid through Accez, and sync with Airbnb, Booking.com and Expedia through the add-on.',
+    'Accez property management is free to join, with no plans to buy, a 3% platform fee on bookings paid through Accez, and sync with Airbnb, Booking.com and Expedia through the add-on.',
     'تملك شركة كلاود فالي منصة 3eesh.life.',
-    'A SAR 200 booking paid online has a platform fee of SAR 2, deducted from the payout.',
-    'If SAR 100 is refunded, the fee drops to SAR 1.',
-    'The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.',
-    'The optional channel manager add-on costs USD 30 (SAR 112.50) a month.',
+    'A SAR 200 booking paid online has a platform fee of SAR 6, deducted from the payout.',
+    'If SAR 100 is refunded, the fee drops to SAR 3.',
+    'The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.',
+    'The optional channel manager add-on costs SAR 112.50 a month (USD 30).',
     'All prices include VAT where it applies.',
     'Both solutions are free to join, so you can sign up and start straight away.',
-    'تُحتسب رسوم منصة 1% على كل حجز يتم عبر 3eesh.life، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك.',
-    'رسوم المنصة 1% منفصلة عن أي رسوم لمعالجة الدفع.',
+    'تُحتسب رسوم منصة 3% على كل حجز يتم عبر 3eesh.life، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك.',
+    'رسوم المنصة 3% منفصلة عن أي رسوم لمعالجة الدفع.',
   ]
   for (const r of ok) it(`allows: ${r}`, () => expect(bannedPhrase(r)).toBeNull())
   const bad = [
     'There is a 5% fee on every booking.',
     'Growth charges 3.5% commission.',
-    '3eesh.life takes a 1% commission.',
-    'نأخذ عمولة 1% على كل حجز.',
+    '3eesh.life takes a 3% commission.',
+    'نأخذ عمولة 3% على كل حجز.',
     'The fee is 10% on a new client\'s first booking.',
     'The Free plan fee is 15% on the first booking.',
     'The fee applies only to a new client\'s first marketplace booking.',
@@ -101,18 +101,18 @@ describe('the 1% platform fee (owner ruling D-31, 19 Dec 2026)', () => {
     'You can have 10 work orders per month.',
     'Upgrade to the Professional plan for more channels.',
     'Growth includes unlimited staff and services, promo codes and priority listing.',
-    'The fee is 1% plus a 3% fee on venue payments.',
+    'The fee is 3% plus a 1% fee on venue payments.',
     'The fee is capped at SAR 300.',
     'Accez has a 14-day free trial.',
     'The first 1,000 customers get a discount.',
-    'The bank fee is 1%.',
-    'Card processing is included in the 1%.',
-    'The 1% includes 15% VAT.',
-    'رسوم البنك 1%.',
+    'The bank fee is 3%.',
+    'Card processing is included in the 3%.',
+    'The 3% includes 15% VAT.',
+    'رسوم البنك 3%.',
     // Owner ruling 20 Dec 2026: nothing about tips, Airbnb, Booking.com or Expedia reservations, or bookings the business adds itself and the fee.
     'Reservations from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment.',
     'There is no platform fee on Airbnb reservations.',
-    'Tips are not subject to the 1% platform fee and pass to you in full.',
+    'Tips are not subject to the 3% platform fee and pass to you in full.',
     'The platform fee is not charged on tips.',
     'الإكرامية لا تخضع لرسوم المنصة.',
     'Bookings you add yourself, for example a phone or walk in booking, carry no platform fee.',
@@ -145,13 +145,22 @@ describe('3eesh.life pages speak for 3eesh.life', () => {
   })
 })
 
-describe('owner 20 Dec 2026: no monthly fee for both, processing line, add-on in USD first', () => {
-  it('allows the new price wording through every guard', () => {
+describe('"no monthly fee" only about 3eesh.life (owner sheet D-32, 20 Dec 2026)', () => {
+  it('rejects it about property management or both solutions', () => {
+    for (const bad of [
+      'Joining is free with no monthly fee, and a 3% platform fee applies to bookings.',
+      'Accez property management is free to join with no monthly fee.',
+      'Both Accez and 3eesh.life are free to join, with no monthly fee.',
+      'نظام أكسيز لإدارة العقارات مجاني وبلا رسوم شهرية.',
+    ]) expect(monthlyFeeMisused(bad), bad).toBe(true)
+  })
+  it('allows it about 3eesh.life, and "no plans to buy" about property management', () => {
     for (const ok of [
-      'Accez property management is free to join, with no monthly fee, and takes a 1% platform fee on bookings paid through Accez. Standard payment processing fees apply. The channel manager is an optional add-on at USD 30 (SAR 112.50) a month.',
-      '3eesh.life is free to join, with no monthly fee, and takes a 1% platform fee on bookings made through 3eesh.life. Standard payment processing fees apply.',
-      'نظام أكسيز لإدارة العقارات مجاني الانضمام وبدون رسوم شهرية، وتُطبَّق رسوم معالجة الدفع المعتادة.',
-    ]) expect(bannedPhrase(ok), ok).toBeNull()
+      '3eesh.life is free to join with no monthly fee, and it has no plans or tiers.',
+      'منصة 3eesh.life مجانية الانضمام وبلا رسوم شهرية وبلا باقات.',
+      'Accez property management is free to join, with no plans to buy. 3eesh.life has no monthly fee.',
+      'The channel manager add-on costs SAR 112.50 a month.',
+    ]) expect(monthlyFeeMisused(ok), ok).toBe(false)
   })
 })
 
@@ -183,9 +192,9 @@ describe('fixed free-to-join answer for trial or discount questions', () => {
       for (const product of ['accez', '3eesh'] as const) {
         const t = textFor(lang, product).freeToJoin
         expect(bannedPhrase(t), t).toBeNull()
-        expect(t).toMatch(/Standard payment processing fees apply|رسوم معالجة الدفع المعتادة/)
-        expect(t).not.toMatch(/trial|discount|تجريبي|تجربة|خصم|تخفيض|185|3\.5|5%|(?<![\d.])3%/i)
-        expect(t).toMatch(/1%/)
+        expect(monthlyFeeMisused(t), t).toBe(false)
+        expect(t).not.toMatch(/trial|discount|تجريبي|تجربة|خصم|تخفيض|185|3\.5|5%/i)
+        expect(t).toMatch(/3%/)
       }
     }
     expect(textFor('en', '3eesh').freeToJoin).not.toMatch(/Accez/)
