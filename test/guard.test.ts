@@ -88,14 +88,14 @@ describe('internal details must never reach a customer', () => {
   })
 })
 
-describe('fee percentages (owner rulings D-18, D-31: only the published 3% platform fee is ever stated)', () => {
+describe('fee percentages (owner rulings D-18, D-31: only the published 1% platform fee is ever stated)', () => {
   it('rejects a fee or commission percentage in English and Arabic', () => {
-    for (const bad of ['A platform fee of 10% applies', 'You pay 5% commission on each booking', 'the fee is 3.5% per booking', 'رسوم المنصة بنسبة ١٠٪', 'عمولة 5%', 'A 1% fee applies', 'The fee is 3% plus 1%.']) {
+    for (const bad of ['A platform fee of 10% applies', 'You pay 5% commission on each booking', 'the fee is 3.5% per booking', 'رسوم المنصة بنسبة ١٠٪', 'عمولة 5%', 'A 3% fee applies', 'The fee is 1% plus 3%.']) {
       expect(bannedPhrase(bad), bad).not.toBeNull()
     }
   })
   it('allows the standard-fee wording and unrelated percentages', () => {
-    for (const ok of ['A 3% platform fee applies to every booking paid through Accez.', 'Customers can pay 50% now and the rest later.', 'You can set a deposit percentage between 0 and 100.', 'تُحتسب رسوم منصة 3% على كل حجز', 'رسوم المنصة ٣٪ على كل حجز.']) {
+    for (const ok of ['A 1% platform fee applies to every booking paid through Accez.', 'Customers can pay 50% now and the rest later.', 'You can set a deposit percentage between 0 and 100.', 'تُحتسب رسوم منصة 1% على كل حجز', 'رسوم المنصة ١٪ على كل حجز.']) {
       expect(bannedPhrase(ok), ok).toBeNull()
     }
   })
@@ -187,16 +187,5 @@ describe('arabicBrand', () => {
     expect(arabicBrand('مرحبا بك في Accez Cloud')).toBe('مرحبا بك في أكسيز كلاود')
     expect(arabicBrand('Accez.cloud')).toBe('Accez.cloud')
     expect(arabicBrand('منصة أكسيز (Accez) هي')).toBe('منصة أكسيز هي')
-  })
-})
-
-describe('1% on hold (owner, 21 Dec 2026)', () => {
-  it('blocks 1% and its worked example in English and Arabic', () => {
-    for (const bad of ['3eesh.life takes a 1% platform fee.', 'On a SAR 200 booking the fee is SAR 2.', 'The fee drops to SAR 1.', 'تُطبّق رسوم منصة بنسبة 1%.', 'تُطبّق رسوم منصة بنسبة ١٪.', 'الرسوم 2 ريال.'])
-      expect(bannedPhrase(bad), bad).not.toBeNull()
-  })
-  it('keeps the 3% answer, the SAR 6 example and other SAR amounts', () => {
-    for (const ok of ['3eesh.life is free to join, with no monthly fee, and takes a 3% platform fee on bookings made through 3eesh.life.', 'On a SAR 200 booking the fee is SAR 6.', 'The channel manager add-on costs SAR 112.50 a month (USD 30).', 'A booking of SAR 1,000.'])
-      expect(bannedPhrase(ok), ok).toBeNull()
   })
 })

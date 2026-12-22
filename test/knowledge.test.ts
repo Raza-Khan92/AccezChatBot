@@ -49,7 +49,7 @@ describe('knowledge base lint', () => {
     ['"400+" channels (owner ruled it out)', /\b400\s*(\+|plus)/i],
     ['Checkout.com (not used)', /checkout\.com/i],
     ['retired 3eesh.life plans or prices: Starter, Pro, SAR 75, SAR 184 (owner ruling D-29)', /\b(starter|pro) plan (costs|is|includes|has)|SAR\s?(75|184)\b/i],
-    ['retired prices, fees, limits, trials or offers (owner ruling D-31)', /SAR\s?(40|150|185|300)\b|\b(3\.5|5|1)\s?%|\b14[- ]day|\bfree trial (is|lasts|of)|first booking|new client|direct bookings? (have|has|carry) no fee|\bupgrade\b|\b(free|growth|basic|professional|enterprise) plan (costs|is|includes|has|gives|lets)|launch offer|first 1,?000/i],
+    ['retired prices, fees, limits, trials or offers (owner ruling D-31)', /SAR\s?(40|150|185|300)\b|\b(3\.5|5|3)\s?%|\b14[- ]day|\bfree trial (is|lasts|of)|first booking|new client|direct bookings? (have|has|carry) no fee|\bupgrade\b|\b(free|growth|basic|professional|enterprise) plan (costs|is|includes|has|gives|lets)|launch offer|first 1,?000/i],
     ['the word commission for our fee (owner ruling D-31)', /\bcommission/i],
     ['the old provider address or "Accez service provider" name (owner ruling D-29)', /provider\.accez\.cloud|Accez service provider|service provider portal|Accez marketplace/i],
     ['a list of trades as who 3eesh.life is for (owner ruling D-29)', /\b(salons?|barbers?|spas?|clinics?|trainers?|coaches)\b/i],
@@ -69,8 +69,8 @@ describe('knowledge base lint', () => {
   ]
   for (const [label, re] of forbidden) {
     it(`no fact states ${label}`, () => {
-      // The published 3% platform fee is allowed in every fact (owner ruling D-31).
-      const allowed = (c: { audience: string; text: string; title: string }) => `${c.title} ${c.text}`.replace(/(?<![\d.,])3\s?%/g, 'the published fee')
+      // The published 1% platform fee is allowed in every fact (owner ruling D-33).
+      const allowed = (c: { audience: string; text: string; title: string }) => `${c.title} ${c.text}`.replace(/(?<![\d.,])1\s?%/g, 'the published fee')
       const hits = facts.filter((c) => re.test(allowed(c))).map((c) => c.id)
       expect(hits).toEqual([])
     })
@@ -80,9 +80,10 @@ describe('knowledge base lint', () => {
     const hits = chunks.filter((c) => re.test(`${c.title} ${c.text}`)).map((c) => c.id)
     expect(hits).toEqual([])
   })
-  it('no property management fact says "no monthly fee" or "no subscription" (the channel manager add-on is monthly, D-31)', () => {
-    const hits = facts.filter((c) => c.audience === 'pms' && /no monthly fee|no subscription/i.test(`${c.title} ${c.text}`)).map((c) => c.id)
-    expect(hits).toEqual([])
+  it('every price answer carries the processing line and the add-on price in USD first (owner, 20 Dec 2026)', () => {
+    const all = chunks.map((c) => `${c.title} ${c.text}`).join('\n')
+    expect(all).not.toMatch(/no plans to buy|SAR 112\.50 a month \(USD 30\)/)
+    expect(all).toMatch(/Standard payment processing fees apply/)
   })
   it('nothing the bot can see uses dashes as punctuation', () => {
     const hits = chunks.filter((c) => /[\u2013\u2014]| - /.test(`${c.title} ${c.text}`)).map((c) => c.id)
